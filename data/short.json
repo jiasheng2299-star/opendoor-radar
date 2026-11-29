@@ -1,11 +1,11 @@
 {
-  "fetch_attempted_at": "2026-11-28T06:40:59Z",
+  "fetch_attempted_at": "2026-11-29T06:00:06Z",
   "fetch_error": null,
-  "fetched_at": "2026-11-28T06:40:59Z",
+  "fetched_at": "2026-11-29T06:00:06Z",
   "finra": {
     "directory_url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
     "fetch_error": null,
-    "fetched_at": "2026-11-28T06:40:59Z",
+    "fetched_at": "2026-11-29T06:00:06Z",
     "ok": true,
     "rows": [
       {
@@ -197,7 +197,7 @@
   "ok": true,
   "short_interest": {
     "fetch_error": null,
-    "fetched_at": "2026-11-28T06:40:48Z",
+    "fetched_at": "2026-11-29T05:59:55Z",
     "history": [
       {
         "avg_daily_volume": 39178042,
