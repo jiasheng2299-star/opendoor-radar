@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $1.165 on 2026-11-30, change -$0.115 (-8.98%), volume 36,884,300."
+      "text": "Last close $1.185 on 2026-12-01, change +$0.02 (+1.72%), volume 28,712,290."
     },
     {
       "category": "filings",
@@ -25,14 +25,13 @@
     },
     {
       "category": "accountable",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://accountable.opendoor.com/",
+      "text": "Latest weekly acquisition contracts: 283 for the week ending 2026-11-28 (-81 versus the prior week). These are agreements to buy, not completed purchases."
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261130.txt",
-      "text": "FINRA short-volume ratio 53.9% on 2026-11-30 (short volume 11,500,417.51, total volume 21,351,761.37)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261201.txt",
+      "text": "FINRA short-volume ratio 63.8% on 2026-12-01 (short volume 11,320,643.85, total volume 17,749,350.13)."
     },
     {
       "category": "news",
@@ -41,9 +40,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "fetch_error": null,
-  "fetched_at": "2026-12-01T14:45:05Z",
+  "fetched_at": "2026-12-02T19:16:27Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -107,7 +106,8 @@
       "2026-10-31",
       "2026-11-07",
       "2026-11-14",
-      "2026-11-21"
+      "2026-11-21",
+      "2026-11-28"
     ],
     "filings": [
       "0001140361-26-017460",
@@ -162,7 +162,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -333,5 +334,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-01T14:45:05Z"
+  "updated_at": "2026-12-02T19:16:27Z"
 }
