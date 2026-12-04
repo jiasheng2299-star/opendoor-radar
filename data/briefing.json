@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $1.185 on 2026-12-01, change +$0.02 (+1.72%), volume 28,712,290."
+      "text": "Last close $1.18 on 2026-12-02, change -$0.005 (-0.42%), volume 54,309,030."
     },
     {
       "category": "filings",
@@ -31,9 +31,8 @@
     },
     {
       "category": "short",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261203.txt",
+      "text": "FINRA short-volume ratio 44.3% on 2026-12-03 (short volume 11,367,347.17, total volume 25,653,623.09)."
     },
     {
       "category": "news",
@@ -42,9 +41,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "fetch_error": null,
-  "fetched_at": "2026-12-02T20:29:35Z",
+  "fetched_at": "2026-12-04T00:03:45Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -165,7 +164,9 @@
       "2026-11-25",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -336,5 +337,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-02T20:29:35Z"
+  "updated_at": "2026-12-04T00:03:45Z"
 }

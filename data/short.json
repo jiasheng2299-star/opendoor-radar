@@ -1,31 +1,13 @@
 {
-  "fetch_attempted_at": "2026-12-02T20:29:35Z",
+  "fetch_attempted_at": "2026-12-04T00:03:44Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-02T20:29:35Z",
+  "fetched_at": "2026-12-04T00:03:44Z",
   "finra": {
     "directory_url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
     "fetch_error": null,
-    "fetched_at": "2026-12-02T20:29:35Z",
+    "fetched_at": "2026-12-04T00:03:44Z",
     "ok": true,
     "rows": [
-      {
-        "date": "2026-11-03",
-        "markets": "B,Q,N",
-        "short_exempt_volume": 16801.0,
-        "short_ratio": 0.5508316908084911,
-        "short_volume": 8744177.286774,
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261103.txt",
-        "total_volume": 15874499.293858
-      },
-      {
-        "date": "2026-11-04",
-        "markets": "B,Q,N",
-        "short_exempt_volume": 57483.0,
-        "short_ratio": 0.38044055007048067,
-        "short_volume": 10304733.923965,
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261104.txt",
-        "total_volume": 27086318.537958
-      },
       {
         "date": "2026-11-05",
         "markets": "B,Q,N",
@@ -187,17 +169,35 @@
         "short_volume": 11320643.84506,
         "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261201.txt",
         "total_volume": 17749350.127052
+      },
+      {
+        "date": "2026-12-02",
+        "markets": "B,Q,N",
+        "short_exempt_volume": 309997.0,
+        "short_ratio": 0.6198469075041977,
+        "short_volume": 23488305.624071,
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261202.txt",
+        "total_volume": 37893720.755414
+      },
+      {
+        "date": "2026-12-03",
+        "markets": "B,Q,N",
+        "short_exempt_volume": 118640.0,
+        "short_ratio": 0.4431088398872298,
+        "short_volume": 11367347.166475,
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261203.txt",
+        "total_volume": 25653623.090363
       }
     ],
     "source_label": "FINRA Reg SHO CNMS",
-    "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261201.txt",
+    "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261203.txt",
     "stale": false
   },
   "note": "Exchange short interest is a settlement figure published about every two weeks. The daily ratio is FINRA Reg SHO short volume divided by that file's total volume. They are not the same measure.",
   "ok": true,
   "short_interest": {
     "fetch_error": null,
-    "fetched_at": "2026-12-02T20:29:29Z",
+    "fetched_at": "2026-12-04T00:03:41Z",
     "history": [
       {
         "avg_daily_volume": 39178042,
