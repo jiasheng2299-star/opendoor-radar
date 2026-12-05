@@ -6,10 +6,34 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-04T00:03:26Z",
+  "fetch_attempted_at": "2026-12-05T06:26:39Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-04T00:03:26Z",
+  "fetched_at": "2026-12-05T06:26:39Z",
   "launches": [
+    {
+      "date": "2026-12-04",
+      "date_raw": "12/4/26",
+      "description": "Eligible sellers can submit closing information, verify their identity, connect a payout account and sign title and escrow forms through one guided online experience.",
+      "id": "product-114",
+      "tag": "Seller Experience",
+      "title": "Digital Seller Closing Portal"
+    },
+    {
+      "date": "2026-12-04",
+      "date_raw": "12/4/26",
+      "description": "For select homes, listing photos are automatically turned into video ads, helping buyers discover and explore the property.",
+      "id": "product-115",
+      "tag": "AI & Automation",
+      "title": "Automated Listing Video Ads"
+    },
+    {
+      "date": "2026-11-24",
+      "date_raw": "11/24/26",
+      "description": "Automated opening counteroffers for eligible buyer offers on Opendoor homes, informed by pricing and demand signals, with our team handling subsequent negotiations.",
+      "id": "product-113",
+      "tag": "AI & Automation",
+      "title": "Smarter Buyer Counteroffers"
+    },
     {
       "date": "2026-11-19",
       "date_raw": "11/19/26",
