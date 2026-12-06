@@ -25,23 +25,15 @@
     },
     {
       "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [Seller Experience] on 2026-12-04: Digital Seller Closing Portal."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [AI & Automation] on 2026-12-04: Automated Listing Video Ads."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [AI & Automation] on 2026-11-24: Smarter Buyer Counteroffers."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261204.txt",
-      "text": "FINRA short-volume ratio 51.8% on 2026-12-04 (short volume 15,018,311.56, total volume 28,997,883.26)."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "news",
@@ -50,9 +42,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "fetch_error": null,
-  "fetched_at": "2026-12-05T06:27:06Z",
+  "fetched_at": "2026-12-06T06:12:44Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -350,5 +342,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-05T06:27:06Z"
+  "updated_at": "2026-12-06T06:12:44Z"
 }
