@@ -6,10 +6,18 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-08T10:04:42Z",
+  "fetch_attempted_at": "2026-12-09T08:39:18Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-08T10:04:42Z",
+  "fetched_at": "2026-12-09T08:39:18Z",
   "launches": [
+    {
+      "date": "2026-12-07",
+      "date_raw": "12/7/26",
+      "description": "Eligible sellers can now capture their home’s condition through a guided scan in the Opendoor Key app, giving Opendoor a clearer view of each home at move-out and a head start on planning repairs and renovations.",
+      "id": "product-116",
+      "tag": "Seller Experience",
+      "title": "Guided Move-Out Scans"
+    },
     {
       "date": "2026-12-04",
       "date_raw": "12/4/26",
@@ -1371,6 +1379,13 @@
       "week_ending": "2026-11-28",
       "wow": -81,
       "wow_pct": -22.252747252747252
+    },
+    {
+      "contracts": 328,
+      "prior_year": 238,
+      "week_ending": "2026-12-05",
+      "wow": 45,
+      "wow_pct": 15.901060070671377
     }
   ]
 }

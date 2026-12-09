@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $1.08 on 2026-12-07, change -$0.03 (-2.70%), volume 42,820,590."
+      "text": "Last close $1.07 on 2026-12-08, change -$0.01 (-0.93%), volume 41,651,010."
     },
     {
       "category": "filings",
@@ -25,14 +25,18 @@
     },
     {
       "category": "accountable",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://accountable.opendoor.com/",
+      "text": "Latest weekly acquisition contracts: 328 for the week ending 2026-12-05 (+45 versus the prior week). These are agreements to buy, not completed purchases."
+    },
+    {
+      "category": "accountable",
+      "href": "https://accountable.opendoor.com/",
+      "text": "New launch [Seller Experience] on 2026-12-07: Guided Move-Out Scans."
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261207.txt",
-      "text": "FINRA short-volume ratio 41.0% on 2026-12-07 (short volume 11,680,962.75, total volume 28,456,181.87)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261208.txt",
+      "text": "FINRA short-volume ratio 55.1% on 2026-12-08 (short volume 16,168,742.67, total volume 29,331,640.00)."
     },
     {
       "category": "news",
@@ -41,9 +45,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "fetch_error": null,
-  "fetched_at": "2026-12-08T10:04:53Z",
+  "fetched_at": "2026-12-09T08:39:43Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -108,7 +112,8 @@
       "2026-11-07",
       "2026-11-14",
       "2026-11-21",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-05"
     ],
     "filings": [
       "0001140361-26-017460",
@@ -168,7 +173,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -206,6 +212,7 @@
       "product-113",
       "product-114",
       "product-115",
+      "product-116",
       "product-12",
       "product-13",
       "product-14",
@@ -342,5 +349,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-08T10:04:53Z"
+  "updated_at": "2026-12-09T08:39:43Z"
 }
