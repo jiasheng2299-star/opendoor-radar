@@ -25,18 +25,15 @@
     },
     {
       "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "Latest weekly acquisition contracts: 328 for the week ending 2026-12-05 (+45 versus the prior week). These are agreements to buy, not completed purchases."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [Seller Experience] on 2026-12-07: Guided Move-Out Scans."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261208.txt",
-      "text": "FINRA short-volume ratio 55.1% on 2026-12-08 (short volume 16,168,742.67, total volume 29,331,640.00)."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "news",
@@ -47,7 +44,7 @@
   ],
   "date": "2026-12-09",
   "fetch_error": null,
-  "fetched_at": "2026-12-09T08:39:43Z",
+  "fetched_at": "2026-12-09T10:03:11Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -349,5 +346,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-09T08:39:43Z"
+  "updated_at": "2026-12-09T10:03:11Z"
 }
