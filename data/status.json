@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-10T13:24:04Z",
+  "fetched_at": "2026-12-11T13:58:05Z",
   "ok": true,
   "sources": [
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-10T13:23:49Z",
-      "fetched_at": "2026-12-10T13:23:49Z",
+      "fetch_attempted_at": "2026-12-11T13:57:48Z",
+      "fetched_at": "2026-12-11T13:57:48Z",
       "id": "quote",
       "label": "Price",
       "ok": true,
@@ -15,8 +15,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-10T13:23:50Z",
-      "fetched_at": "2026-12-10T13:23:50Z",
+      "fetch_attempted_at": "2026-12-11T13:57:48Z",
+      "fetched_at": "2026-12-11T13:57:48Z",
       "id": "accountable",
       "label": "Opendoor Accountable",
       "ok": true,
@@ -26,8 +26,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-10T13:23:50Z",
-      "fetched_at": "2026-12-10T13:23:50Z",
+      "fetch_attempted_at": "2026-12-11T13:57:48Z",
+      "fetched_at": "2026-12-11T13:57:48Z",
       "id": "filings",
       "label": "Company filings",
       "ok": true,
@@ -37,7 +37,7 @@
     },
     {
       "error": "RuntimeError: Form 4 XML parse produced no transactions; 0001195975-26-000007: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'; 0001816739-26-000008: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'; 0002096999-26-000013: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'",
-      "fetch_attempted_at": "2026-12-10T13:23:54Z",
+      "fetch_attempted_at": "2026-12-11T13:57:52Z",
       "fetched_at": "2026-11-14T13:57:40Z",
       "id": "insiders",
       "label": "Insider trades",
@@ -48,8 +48,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-10T13:24:00Z",
-      "fetched_at": "2026-12-10T13:24:00Z",
+      "fetch_attempted_at": "2026-12-11T13:57:57Z",
+      "fetched_at": "2026-12-11T13:57:57Z",
       "id": "holders",
       "label": "Institutional holdings",
       "ok": true,
@@ -59,8 +59,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-10T13:24:04Z",
-      "fetched_at": "2026-12-10T13:24:04Z",
+      "fetch_attempted_at": "2026-12-11T13:58:05Z",
+      "fetched_at": "2026-12-11T13:58:05Z",
       "id": "short",
       "label": "Short interest",
       "ok": true,
@@ -70,7 +70,7 @@
     },
     {
       "error": "AttributeError: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'",
-      "fetch_attempted_at": "2026-12-10T13:24:04Z",
+      "fetch_attempted_at": "2026-12-11T13:58:05Z",
       "fetched_at": "2026-11-14T13:57:59Z",
       "id": "news",
       "label": "News",
@@ -82,7 +82,7 @@
     {
       "error": null,
       "fetch_attempted_at": null,
-      "fetched_at": "2026-12-10T13:24:04Z",
+      "fetched_at": "2026-12-11T13:58:05Z",
       "id": "briefing",
       "label": "Daily briefing",
       "ok": true,

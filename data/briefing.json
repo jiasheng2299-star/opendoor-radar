@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $1.17 on 2026-12-09, change +$0.10 (+9.35%), volume 47,481,390."
+      "text": "Last close $1.035 on 2026-12-10, change -$0.135 (-11.54%), volume 34,864,910. The absolute move is over 10%."
     },
     {
       "category": "filings",
@@ -25,19 +25,13 @@
     },
     {
       "category": "accountable",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://accountable.opendoor.com/",
+      "text": "New launch [Seller Experience] on 2026-12-10: Clearer Upfront Cash Planning."
     },
     {
       "category": "short",
-      "href": "https://www.nasdaq.com/market-activity/stocks/open/short-interest",
-      "text": "Exchange short interest 228,053,530 shares, settlement date 2026-11-30, average daily volume 48,951,243, days to cover 4.66."
-    },
-    {
-      "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261209.txt",
-      "text": "FINRA short-volume ratio 51.0% on 2026-12-09 (short volume 14,519,958.61, total volume 28,479,848.84)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261210.txt",
+      "text": "FINRA short-volume ratio 61.0% on 2026-12-10 (short volume 14,485,678.52, total volume 23,734,676.46)."
     },
     {
       "category": "news",
@@ -46,9 +40,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "fetch_error": null,
-  "fetched_at": "2026-12-10T13:24:04Z",
+  "fetched_at": "2026-12-11T13:58:05Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -176,7 +170,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -215,6 +210,7 @@
       "product-114",
       "product-115",
       "product-116",
+      "product-117",
       "product-12",
       "product-13",
       "product-14",
@@ -352,5 +348,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-10T13:24:04Z"
+  "updated_at": "2026-12-11T13:58:05Z"
 }

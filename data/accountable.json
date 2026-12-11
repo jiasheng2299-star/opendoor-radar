@@ -6,10 +6,18 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-10T13:23:50Z",
+  "fetch_attempted_at": "2026-12-11T13:57:48Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-10T13:23:50Z",
+  "fetched_at": "2026-12-11T13:57:48Z",
   "launches": [
+    {
+      "date": "2026-12-10",
+      "date_raw": "12/10/26",
+      "description": "Cash Now, More Later sellers can now enter their home loan balances and see when their chosen upfront payment would require additional cash at closing, helping them plan their next move with greater confidence.",
+      "id": "product-117",
+      "tag": "Seller Experience",
+      "title": "Clearer Upfront Cash Planning"
+    },
     {
       "date": "2026-12-07",
       "date_raw": "12/7/26",
