@@ -1,10 +1,10 @@
 {
-  "fetch_attempted_at": "2026-12-11T13:58:05Z",
+  "fetch_attempted_at": "2026-12-12T13:56:56Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-11T13:58:05Z",
+  "fetched_at": "2026-12-12T13:56:56Z",
   "finra": {
     "directory_url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
-    "fetch_error": null,
+    "fetch_error": "RuntimeError: request failed for https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261115.txt: The read operation timed out",
     "fetched_at": "2026-12-11T13:58:05Z",
     "ok": true,
     "rows": [
@@ -191,13 +191,13 @@
     ],
     "source_label": "FINRA Reg SHO CNMS",
     "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261210.txt",
-    "stale": false
+    "stale": true
   },
   "note": "Exchange short interest is a settlement figure published about every two weeks. The daily ratio is FINRA Reg SHO short volume divided by that file's total volume. They are not the same measure.",
   "ok": true,
   "short_interest": {
     "fetch_error": null,
-    "fetched_at": "2026-12-11T13:58:01Z",
+    "fetched_at": "2026-12-12T13:56:16Z",
     "history": [
       {
         "avg_daily_volume": 48951243,
