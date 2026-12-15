@@ -1,22 +1,13 @@
 {
-  "fetch_attempted_at": "2026-12-14T12:50:38Z",
+  "fetch_attempted_at": "2026-12-15T18:42:16Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-14T12:50:38Z",
+  "fetched_at": "2026-12-15T18:42:16Z",
   "finra": {
     "directory_url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
     "fetch_error": null,
-    "fetched_at": "2026-12-14T12:50:38Z",
+    "fetched_at": "2026-12-15T18:42:16Z",
     "ok": true,
     "rows": [
-      {
-        "date": "2026-11-13",
-        "markets": "B,Q,N",
-        "short_exempt_volume": 1446444.370281,
-        "short_ratio": 0.6838323964842374,
-        "short_volume": 12130534.639577,
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261113.txt",
-        "total_volume": 17739046.441706
-      },
       {
         "date": "2026-11-16",
         "markets": "B,Q,N",
@@ -187,17 +178,26 @@
         "short_volume": 10445156.30107,
         "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261211.txt",
         "total_volume": 17934030.606237
+      },
+      {
+        "date": "2026-12-14",
+        "markets": "B,Q,N",
+        "short_exempt_volume": 27469.0,
+        "short_ratio": 0.6802184481745587,
+        "short_volume": 40399051.650297,
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261214.txt",
+        "total_volume": 59391290.781237
       }
     ],
     "source_label": "FINRA Reg SHO CNMS",
-    "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261211.txt",
+    "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261214.txt",
     "stale": false
   },
   "note": "Exchange short interest is a settlement figure published about every two weeks. The daily ratio is FINRA Reg SHO short volume divided by that file's total volume. They are not the same measure.",
   "ok": true,
   "short_interest": {
     "fetch_error": null,
-    "fetched_at": "2026-12-14T12:50:34Z",
+    "fetched_at": "2026-12-15T18:42:07Z",
     "history": [
       {
         "avg_daily_volume": 48951243,
