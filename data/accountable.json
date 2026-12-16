@@ -6,9 +6,9 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-15T18:41:52Z",
+  "fetch_attempted_at": "2026-12-16T10:37:27Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-15T18:41:52Z",
+  "fetched_at": "2026-12-16T10:37:27Z",
   "launches": [
     {
       "date": "2026-12-10",
@@ -1394,6 +1394,13 @@
       "week_ending": "2026-12-05",
       "wow": 45,
       "wow_pct": 15.901060070671377
+    },
+    {
+      "contracts": 329,
+      "prior_year": 195,
+      "week_ending": "2026-12-12",
+      "wow": 1,
+      "wow_pct": 0.3048780487804878
     }
   ]
 }

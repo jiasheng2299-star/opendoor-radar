@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $0.9215 on 2026-12-14, change -$0.0935 (-9.21%), volume 82,605,240."
+      "text": "Last close $0.9247 on 2026-12-15, change +$0.0032 (+0.35%), volume 83,651,540."
     },
     {
       "category": "filings",
@@ -25,14 +25,13 @@
     },
     {
       "category": "accountable",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://accountable.opendoor.com/",
+      "text": "Latest weekly acquisition contracts: 329 for the week ending 2026-12-12 (+1 versus the prior week). These are agreements to buy, not completed purchases."
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261214.txt",
-      "text": "FINRA short-volume ratio 68.0% on 2026-12-14 (short volume 40,399,051.65, total volume 59,391,290.78)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261215.txt",
+      "text": "FINRA short-volume ratio 64.6% on 2026-12-15 (short volume 38,879,805.23, total volume 60,223,618.53)."
     },
     {
       "category": "news",
@@ -43,7 +42,7 @@
   ],
   "date": "2026-12-16",
   "fetch_error": null,
-  "fetched_at": "2026-12-15T18:42:16Z",
+  "fetched_at": "2026-12-16T10:37:45Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -109,7 +108,8 @@
       "2026-11-14",
       "2026-11-21",
       "2026-11-28",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-12"
     ],
     "filings": [
       "0001140361-26-017460",
@@ -174,7 +174,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -351,5 +352,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-15T18:42:16Z"
+  "updated_at": "2026-12-16T10:37:45Z"
 }

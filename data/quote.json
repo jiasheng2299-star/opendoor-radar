@@ -1,19 +1,14 @@
 {
-  "change": -0.0935,
-  "change_pct": -9.2118,
+  "change": 0.0032,
+  "change_pct": 0.3473,
   "currency": "USD",
   "fallback_error": "Yahoo: Yahoo chart HTTP 429",
-  "fetch_attempted_at": "2026-12-15T18:41:51Z",
+  "fetch_attempted_at": "2026-12-16T10:37:26Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-15T18:41:51Z",
-  "last_close": 0.9215,
+  "fetched_at": "2026-12-16T10:37:26Z",
+  "last_close": 0.9247,
   "ok": true,
   "points": [
-    {
-      "close": 4.31,
-      "date": "2026-06-08",
-      "volume": 22894180
-    },
     {
       "close": 4.34,
       "date": "2026-06-09",
@@ -668,16 +663,21 @@
       "close": 0.9215,
       "date": "2026-12-14",
       "volume": 82605240
+    },
+    {
+      "close": 0.9247,
+      "date": "2026-12-15",
+      "volume": 83651540
     }
   ],
-  "previous_close": 1.015,
-  "previous_session_date": "2026-12-11",
-  "session_date": "2026-12-14",
+  "previous_close": 0.9215,
+  "previous_session_date": "2026-12-14",
+  "session_date": "2026-12-15",
   "source": "nasdaq",
-  "source_api": "https://api.nasdaq.com/api/quote/OPEN/historical?assetclass=stocks&fromdate=2026-06-08&todate=2026-12-15&limit=300",
+  "source_api": "https://api.nasdaq.com/api/quote/OPEN/historical?assetclass=stocks&fromdate=2026-06-09&todate=2026-12-16&limit=300",
   "source_label": "Nasdaq",
   "source_url": "https://www.nasdaq.com/market-activity/stocks/open",
   "stale": false,
   "symbol": "OPEN",
-  "volume": 82605240
+  "volume": 83651540
 }
