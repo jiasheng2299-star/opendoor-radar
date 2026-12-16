@@ -3,9 +3,9 @@
   "change_pct": 0.3473,
   "currency": "USD",
   "fallback_error": "Yahoo: Yahoo chart HTTP 429",
-  "fetch_attempted_at": "2026-12-16T10:37:26Z",
+  "fetch_attempted_at": "2026-12-16T11:13:15Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-16T10:37:26Z",
+  "fetched_at": "2026-12-16T11:13:15Z",
   "last_close": 0.9247,
   "ok": true,
   "points": [
