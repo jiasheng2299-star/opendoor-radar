@@ -6,15 +6,23 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-16T11:13:15Z",
+  "fetch_attempted_at": "2026-12-17T04:55:14Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-16T11:13:15Z",
+  "fetched_at": "2026-12-17T04:55:14Z",
   "launches": [
+    {
+      "date": "2026-12-16",
+      "date_raw": "12/16/2026",
+      "description": "Upgraded the cost models behind our offers to better reflect each home, bringing approved changes in financing, maintenance and resale costs into pricing faster.",
+      "id": "product-121",
+      "tag": "AI & Automation",
+      "title": "Hyper-Tailored Home Cost Models"
+    },
     {
       "date": "2026-12-10",
       "date_raw": "12/10/26",
       "description": "Cash Now, More Later sellers can now enter their home loan balances and see when their chosen upfront payment would require additional cash at closing, helping them plan their next move with greater confidence.",
-      "id": "product-117",
+      "id": "product-118",
       "tag": "Seller Experience",
       "title": "Clearer Upfront Cash Planning"
     },
@@ -22,15 +30,23 @@
       "date": "2026-12-07",
       "date_raw": "12/7/26",
       "description": "Eligible sellers can now capture their home’s condition through a guided scan in the Opendoor Key app, giving Opendoor a clearer view of each home at move-out and a head start on planning repairs and renovations.",
-      "id": "product-116",
+      "id": "product-117",
       "tag": "Seller Experience",
       "title": "Guided Move-Out Scans"
+    },
+    {
+      "date": "2026-12-07",
+      "date_raw": "12/7/2026",
+      "description": "Put customers in control of their Opendoor updates, with email and text preferences tailored to their interests across selling, buying, mortgages and home value - all managed from their account.",
+      "id": "product-122",
+      "tag": "Seller Experience",
+      "title": "Personalized Communication Preferences"
     },
     {
       "date": "2026-12-04",
       "date_raw": "12/4/26",
       "description": "Eligible sellers can submit closing information, verify their identity, connect a payout account and sign title and escrow forms through one guided online experience.",
-      "id": "product-114",
+      "id": "product-115",
       "tag": "Seller Experience",
       "title": "Digital Seller Closing Portal"
     },
@@ -38,9 +54,33 @@
       "date": "2026-12-04",
       "date_raw": "12/4/26",
       "description": "For select homes, listing photos are automatically turned into video ads, helping buyers discover and explore the property.",
-      "id": "product-115",
+      "id": "product-116",
       "tag": "AI & Automation",
       "title": "Automated Listing Video Ads"
+    },
+    {
+      "date": "2026-12-03",
+      "date_raw": "12/3/2026",
+      "description": "Walkthrough videos now lead eligible Opendoor home listings and play directly in map previews. Supported shared links also show video previews, giving buyers more ways to explore a home before booking a tour.",
+      "id": "product-119",
+      "tag": "Buyer Experience",
+      "title": "Walkthrough Videos Across Home Listings"
+    },
+    {
+      "date": "2026-12-01",
+      "date_raw": "12/1/2026",
+      "description": "Built an AI advertising system that uses campaign results to guide the next round of creative, with human review before ads launch.",
+      "id": "product-120",
+      "tag": "AI & Automation",
+      "title": "AI Creative Learning Engine"
+    },
+    {
+      "date": "2026-11-26",
+      "date_raw": "11/26/2026",
+      "description": "Explore Opendoor homes with redesigned maps, search filters, and home-detail pages that bring photos, floor plans, and self-tour times together. Saved homes and Coming Soon reminders help buyers keep track of the homes they’re considering.",
+      "id": "product-114",
+      "tag": "Buyer Experience",
+      "title": "Redesigned Home Search on the Web"
     },
     {
       "date": "2026-11-24",
