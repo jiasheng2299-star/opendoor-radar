@@ -3,7 +3,7 @@
     {
       "category": "price",
       "href": "https://www.nasdaq.com/market-activity/stocks/open",
-      "text": "Last close $0.9154 on 2026-12-16, change -$0.0093 (-1.01%), volume 37,095,780."
+      "text": "Last close $0.9154 on 2026-12-16, change -$0.0093 (-1.01%), volume 37,095,780. Quote figures are from the last successful fetch."
     },
     {
       "category": "filings",
@@ -25,33 +25,14 @@
     },
     {
       "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [AI & Automation] on 2026-12-16: Hyper-Tailored Home Cost Models."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [Seller Experience] on 2026-12-10: Clearer Upfront Cash Planning."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [Seller Experience] on 2026-12-07: Personalized Communication Preferences."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [Buyer Experience] on 2026-12-03: Walkthrough Videos Across Home Listings."
-    },
-    {
-      "category": "accountable",
-      "href": "https://accountable.opendoor.com/",
-      "text": "New launch [AI & Automation] on 2026-12-01: AI Creative Learning Engine."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261216.txt",
-      "text": "FINRA short-volume ratio 67.9% on 2026-12-16 (short volume 15,021,453.30, total volume 22,127,166.46)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261217.txt",
+      "text": "FINRA short-volume ratio 50.6% on 2026-12-17 (short volume 10,265,575.51, total volume 20,302,840.12)."
     },
     {
       "category": "news",
@@ -60,9 +41,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "fetch_error": null,
-  "fetched_at": "2026-12-17T04:55:58Z",
+  "fetched_at": "2026-12-18T04:20:11Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -196,7 +177,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -378,5 +360,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-17T04:55:58Z"
+  "updated_at": "2026-12-18T04:20:11Z"
 }
