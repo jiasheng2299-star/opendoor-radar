@@ -1,11 +1,11 @@
 {
-  "fetch_attempted_at": "2026-12-19T04:14:53Z",
+  "fetch_attempted_at": "2026-12-20T03:59:14Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-19T04:14:53Z",
+  "fetched_at": "2026-12-20T03:59:14Z",
   "finra": {
     "directory_url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
     "fetch_error": null,
-    "fetched_at": "2026-12-19T04:14:53Z",
+    "fetched_at": "2026-12-20T03:59:14Z",
     "ok": true,
     "rows": [
       {
