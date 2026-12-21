@@ -42,9 +42,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "fetch_error": null,
-  "fetched_at": "2026-12-20T03:59:14Z",
+  "fetched_at": "2026-12-21T04:26:23Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -362,5 +362,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-20T03:59:14Z"
+  "updated_at": "2026-12-21T04:26:23Z"
 }
