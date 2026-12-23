@@ -25,14 +25,13 @@
     },
     {
       "category": "accountable",
-      "href": null,
-      "muted": true,
-      "text": "No new updates"
+      "href": "https://accountable.opendoor.com/",
+      "text": "Latest weekly acquisition contracts: 301 for the week ending 2026-12-19 (-28 versus the prior week). These are agreements to buy, not completed purchases."
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261221.txt",
-      "text": "FINRA short-volume ratio 60.2% on 2026-12-21 (short volume 17,939,294.23, total volume 29,805,061.43)."
+      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261222.txt",
+      "text": "FINRA short-volume ratio 55.5% on 2026-12-22 (short volume 14,864,177.77, total volume 26,797,700.99)."
     },
     {
       "category": "news",
@@ -41,9 +40,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "fetch_error": null,
-  "fetched_at": "2026-12-22T05:52:18Z",
+  "fetched_at": "2026-12-23T04:08:25Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -110,7 +109,8 @@
       "2026-11-21",
       "2026-11-28",
       "2026-12-05",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-19"
     ],
     "filings": [
       "0001140361-26-017460",
@@ -180,7 +180,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "insiders": [
       "0001195975-26-000002|2026-06-11|A|41667.0|Common Stock",
@@ -362,5 +363,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2026-12-22T05:52:18Z"
+  "updated_at": "2026-12-23T04:08:25Z"
 }
