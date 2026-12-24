@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T05:05:28Z",
+  "fetched_at": "2026-12-24T05:13:25Z",
   "ok": true,
   "sources": [
     {
-      "error": "RuntimeError: Yahoo: Yahoo chart HTTP 429; Nasdaq: request failed for https://api.nasdaq.com/api/quote/OPEN/historical?assetclass=stocks&fromdate=2026-06-16&todate=2026-12-23&limit=300: The read operation timed out",
-      "fetch_attempted_at": "2026-12-23T05:03:40Z",
+      "error": "RuntimeError: Yahoo: Yahoo chart HTTP 429; Nasdaq: request failed for https://api.nasdaq.com/api/quote/OPEN/historical?assetclass=stocks&fromdate=2026-06-17&todate=2026-12-24&limit=300: The read operation timed out",
+      "fetch_attempted_at": "2026-12-24T05:11:30Z",
       "fetched_at": "2026-12-17T04:55:14Z",
       "id": "quote",
       "label": "Price",
@@ -15,8 +15,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-23T05:03:40Z",
-      "fetched_at": "2026-12-23T05:03:40Z",
+      "fetch_attempted_at": "2026-12-24T05:11:31Z",
+      "fetched_at": "2026-12-24T05:11:31Z",
       "id": "accountable",
       "label": "Opendoor Accountable",
       "ok": true,
@@ -26,8 +26,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-23T05:03:40Z",
-      "fetched_at": "2026-12-23T05:03:40Z",
+      "fetch_attempted_at": "2026-12-24T05:11:31Z",
+      "fetched_at": "2026-12-24T05:11:31Z",
       "id": "filings",
       "label": "Company filings",
       "ok": true,
@@ -37,7 +37,7 @@
     },
     {
       "error": "RuntimeError: Form 4 XML parse produced no transactions; 0001962729-26-000010: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'; 0001195975-26-000007: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'; 0001816739-26-000008: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'",
-      "fetch_attempted_at": "2026-12-23T05:03:44Z",
+      "fetch_attempted_at": "2026-12-24T05:11:36Z",
       "fetched_at": "2026-11-14T13:57:40Z",
       "id": "insiders",
       "label": "Insider trades",
@@ -48,8 +48,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-23T05:03:49Z",
-      "fetched_at": "2026-12-23T05:03:49Z",
+      "fetch_attempted_at": "2026-12-24T05:11:40Z",
+      "fetched_at": "2026-12-24T05:11:40Z",
       "id": "holders",
       "label": "Institutional holdings",
       "ok": true,
@@ -59,8 +59,8 @@
     },
     {
       "error": null,
-      "fetch_attempted_at": "2026-12-23T05:05:28Z",
-      "fetched_at": "2026-12-23T05:05:28Z",
+      "fetch_attempted_at": "2026-12-24T05:13:25Z",
+      "fetched_at": "2026-12-24T05:13:25Z",
       "id": "short",
       "label": "Short interest",
       "ok": true,
@@ -70,7 +70,7 @@
     },
     {
       "error": "AttributeError: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'",
-      "fetch_attempted_at": "2026-12-23T05:05:28Z",
+      "fetch_attempted_at": "2026-12-24T05:13:25Z",
       "fetched_at": "2026-11-14T13:57:59Z",
       "id": "news",
       "label": "News",
@@ -82,7 +82,7 @@
     {
       "error": null,
       "fetch_attempted_at": null,
-      "fetched_at": "2026-12-23T05:05:28Z",
+      "fetched_at": "2026-12-24T05:13:25Z",
       "id": "briefing",
       "label": "Daily briefing",
       "ok": true,
