@@ -1,5 +1,5 @@
 {
-  "fetch_attempted_at": "2026-12-25T04:58:52Z",
+  "fetch_attempted_at": "2026-12-26T04:56:37Z",
   "fetch_error": "AttributeError: 'zoneinfo.ZoneInfo' object has no attribute 'fromstring'",
   "fetched_at": "2026-11-14T13:57:59Z",
   "items": [
