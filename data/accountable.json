@@ -6,10 +6,26 @@
     "ok": false,
     "source_url": "https://opendoor.army/charts/weekly"
   },
-  "fetch_attempted_at": "2026-12-26T04:54:48Z",
+  "fetch_attempted_at": "2026-12-27T04:42:33Z",
   "fetch_error": null,
-  "fetched_at": "2026-12-26T04:54:48Z",
+  "fetched_at": "2026-12-27T04:42:33Z",
   "launches": [
+    {
+      "date": "2026-12-22",
+      "date_raw": "12/22/2026",
+      "description": "CNML sellers can follow their home from listing through resale in the same dashboard they used to close. A single timeline shows what’s happened and what’s next, and the dashboard shows confirmed payments separately from the original estimate.",
+      "id": "product-123",
+      "tag": "Seller Experience",
+      "title": "Cash Now, More Later Resale Dashboard"
+    },
+    {
+      "date": "2026-12-18",
+      "date_raw": "12/18/2026",
+      "description": "Agents making offers on Opendoor homes can pick up where they left off, even on another device. They can step away to gather documents and return without re-entering their offer details.",
+      "id": "product-124",
+      "tag": "Agent & Partner",
+      "title": "Save and Resume Agent Offers"
+    },
     {
       "date": "2026-12-16",
       "date_raw": "12/16/2026",
