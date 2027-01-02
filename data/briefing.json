@@ -31,8 +31,9 @@
     },
     {
       "category": "short",
-      "href": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261231.txt",
-      "text": "FINRA short-volume ratio 52.1% on 2026-12-31 (short volume 17,258,477.59, total volume 33,149,914.07)."
+      "href": null,
+      "muted": true,
+      "text": "No new updates"
     },
     {
       "category": "news",
@@ -41,9 +42,9 @@
       "text": "No new updates"
     }
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "fetch_error": null,
-  "fetched_at": "2027-01-01T05:45:58Z",
+  "fetched_at": "2027-01-02T05:11:08Z",
   "ok": true,
   "placeholder": false,
   "seen": {
@@ -373,5 +374,5 @@
   "source_label": "This site's fetch",
   "source_url": null,
   "stale": false,
-  "updated_at": "2027-01-01T05:45:58Z"
+  "updated_at": "2027-01-02T05:11:08Z"
 }
